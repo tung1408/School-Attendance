@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Hệ Thống Điểm Danh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>📚 HỆ THỐNG ĐIỂM DANH</h1>
+
+<div class="container">
+
+    <h2>➕ Thêm học sinh</h2>
+    <input type="text" id="nameInput" placeholder="Tên học sinh">
+    <input type="date" id="dobInput">
+    <button onclick="addStudent()">Thêm</button>
+
+    <h2>📋 Danh sách lớp</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Tên</th>
+                <th>Ngày sinh</th>
+                <th>Buổi vắng</th>
+                <th>Điểm danh</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+
+    <div class="stats">
+        <h2>📊 Thống kê cuối tháng</h2>
+        <p>👨‍🎓 Tổng học sinh: <span id="total"></span></p>
+        <p>❌ Tổng buổi vắng: <span id="totalAbsent"></span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
